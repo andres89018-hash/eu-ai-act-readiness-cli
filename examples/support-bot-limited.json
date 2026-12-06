@@ -1,0 +1,14 @@
+{
+  "name": "docs-support-assistant",
+  "description": "Answers developer questions from public documentation.",
+  "domain": "customer_support",
+  "practices": [],
+  "interacts_with_humans": true,
+  "generates_synthetic_media": false,
+  "eu_market": true,
+  "controls": {
+    "ai_disclosure": true,
+    "human_oversight": true,
+    "logging_enabled": true
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "resume-ranker-v1",
+  "description": "Ranks job applicants for software engineering roles.",
+  "domain": "employment_hr",
+  "practices": [],
+  "interacts_with_humans": false,
+  "generates_synthetic_media": false,
+  "eu_market": true,
+  "controls": {
+    "human_oversight": true,
+    "logging_enabled": true,
+    "technical_docs": false,
+    "conformity_assessment": false,
+    "risk_management_system": false
+  }
+}

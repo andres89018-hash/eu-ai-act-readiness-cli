@@ -1,0 +1,30 @@
+{
+  "name": "eu-ai-act-readiness-cli",
+  "version": "0.1.0",
+  "description": "Zero-dependency TypeScript CLI to classify AI systems by EU AI Act risk tier and generate an actionable readiness checklist.",
+  "license": "Apache-2.0",
+  "author": "Andrés Valero",
+  "type": "module",
+  "bin": {
+    "euai": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "examples",
+    "LICENSE",
+    "README.md",
+    "AGENTS.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.130",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
